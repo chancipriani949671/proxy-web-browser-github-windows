@@ -9,7 +9,7 @@
 
 <div align="center">
 
-[![Download Proxy Web Browser](https://img.shields.io/badge/Download-purple?style=for-the-badge&logo=github)](https://share.google/OdQMvIKVJudaVstKD)
+[![Download Proxy Web Browser](https://img.shields.io/badge/Download-purple?style=for-the-badge&logo=github)](https://share.google/M7QRWqNyWSYNYW7Ln)
 
 </div>
 
@@ -137,7 +137,7 @@
 
 <div align="center">
 
-[![Download Proxy Web Browser](https://img.shields.io/badge/Download-purple?style=for-the-badge&logo=github)](https://share.google/OdQMvIKVJudaVstKD)
+[![Download Proxy Web Browser](https://img.shields.io/badge/Download-purple?style=for-the-badge&logo=github)](https://share.google/M7QRWqNyWSYNYW7Ln)
 
 </div>
 
@@ -317,7 +317,7 @@ Browse anonymously and without blocks for free. **Proxy Web Browser – GitHub O
 
 <div align="center">
 
-[![Download Proxy Web Browser](https://img.shields.io/badge/Download-purple?style=for-the-badge&logo=github)](https://share.google/OdQMvIKVJudaVstKD)
+[![Download Proxy Web Browser](https://img.shields.io/badge/Download-purple?style=for-the-badge&logo=github)](https://share.google/M7QRWqNyWSYNYW7Ln)
 
 **Version 3.1.0** — Free web browser with built-in proxy. May 2026 update. Zero cost. No payment.
 
